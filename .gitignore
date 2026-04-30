@@ -1,0 +1,22 @@
+# GHDL 编译生成的中间文件和可执行文件
+*.cf
+*.o
+tb_adc_test
+tb_adc_test.exe
+
+# 忽略下载工具链过程中产生的临时压缩包
+*.zip
+
+# 仿真生成的波形文件 (通常体积较大，不建议上传)
+*.vcd
+*.ghw
+
+# 忽略本地的仿真工具链包 (强烈建议不要把软件本体传到 Git)
+ghdl/
+gtkwave64/
+
+# Windows 系统的系统文件
+Thumbs.db
+
+#忽略release文件夹
+release/
